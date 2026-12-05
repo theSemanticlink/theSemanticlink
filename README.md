@@ -41,18 +41,18 @@ I'm making JusticeBridge AI better and getting stronger at React and Firebase. I
 
 ## Beyond the editor
 
-I'm an executive member of **IEEE WIE** (Women in Engineering) and **IEEE RAS** (Robotics and Automation Society).
+I'm an Assistant Program Convener of **IEEE WIE** (Women in Engineering) and a Program Coordinator of **IEEE RAS** (Robotics and Automation Society).
 
 ## Say hello
 
 | | |
 |---|---|
 | 🌐 Portfolio | [My digital workshop](https://thesemanticlink.github.io/My-Portfolio/) |
-| 💼 LinkedIn | [PASTE_LINKEDIN_LINK](PASTE_LINKEDIN_LINK) |
-| 🐦 X | [PASTE_TWITTER_LINK](PASTE_TWITTER_LINK) |
-| 📘 Facebook | [PASTE_FACEBOOK_LINK](PASTE_FACEBOOK_LINK) |
-| ⚔️ Codeforces | [PASTE_CODEFORCES_LINK](PASTE_CODEFORCES_LINK) |
-| 💬 Discord | PASTE_DISCORD_USERNAME |
-| ✉️ Email | sabihaferdousi357@gmail.com |
+| 💼 LinkedIn | [https://www.linkedin.com/in/sabiha-ferdousi-saba-201891328] |
+| 🐦 X | [https://x.com/SabihaFerdousi4] |
+| 📘 Facebook | [https://www.facebook.com/Sabiha.Ferdousi.4] |
+| ⚔️ Codeforces | [https://codeforces.com/profile/Sabiha462] |
+| 💬 Discord | sabiha_357 |
+| ✉️ Email | sabihasaba2123@gmail.com |
 
 <p align="center"><i>Open to projects, ideas and good conversations.</i></p>
