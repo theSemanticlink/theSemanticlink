@@ -1,52 +1,58 @@
 <!--
-SETUP: Create a PUBLIC repo named exactly "theSemanticlink" (same as your username),
-tick "Add a README", and paste this file in. It will show on your profile page.
-Replace every PASTE_..._LINK below with your real link (or delete that line).
+SETUP: Make a PUBLIC repo named exactly "theSemanticlink", tick "Add a README".
+Upload BOTH files into the repo root: README.md and banner.svg.
+Then replace each PASTE_... below with your real link (or delete that line).
 -->
 
-# Hi, I'm Sabiha 👋
+<p align="center">
+  <img src="./banner.svg" alt="Sabiha Ferdousi Saba, my digital workshop" width="100%">
+</p>
 
-**CSE student at IIUC, Chittagong. I turn ideas into code.**
+<p align="center">
+  <b>I like problems that have a real person on the other side of them.</b><br>
+  So far that's meant a legal helper that listens, a login gate, a space-weather watcher and a plant shop.
+</p>
 
-I build web apps and AI tools. I like projects where a real problem comes first and the code follows.
+<br>
 
----
+## On the workbench
 
-### 🔧 What I'm building
+| Project | What it does | Built with |
+|---|---|---|
+| [**JusticeBridge AI** (ন্যায়সেতু)](https://github.com/theSemanticlink/JusticeBridge-Ai-) | A voice-first legal co-pilot for Bangladesh. Speak a complaint or photograph a document, and it helps turn it into court-ready, AI-verified paperwork. | Python |
+| [**GateKeeper**](https://github.com/theSemanticlink/GateKeeper-react-auth) | Sign-in and protected pages, so only the right people reach private routes. | React, Firebase, React Router |
+| [**Custos Solaris**](https://github.com/theSemanticlink/Custos-Solaris) | A space weather monitoring web project, built with my team for the NASA Space Apps Challenge. | HTML, CSS, JavaScript |
+| [**PlantAura**](https://github.com/theSemanticlink/PlantAura---Online-Plant-Shop) | An online plant shop where you can browse, search and shop. | HTML, CSS, JavaScript |
 
-- **[JusticeBridge AI (ন্যায়সেতু)](https://github.com/theSemanticlink/JusticeBridge-Ai-)** is a voice-first legal co-pilot for Bangladesh. You speak a complaint or photograph a document, and it helps turn that into court-ready, AI-verified paperwork.
-- **[GateKeeper](https://github.com/theSemanticlink/GateKeeper-react-auth)** is a React app with Firebase Authentication, React Router and protected routes.
-- **[Custos Solaris](https://github.com/theSemanticlink/Custos-Solaris)** is a space weather monitoring web project, built with my team for the NASA Space Apps Challenge.
-- **[PlantAura](https://github.com/theSemanticlink/PlantAura---Online-Plant-Shop)** is an online plant shop built with HTML, CSS and JavaScript.
+More on my [repositories page](https://github.com/theSemanticlink?tab=repositories).
 
-More in my [repositories](https://github.com/theSemanticlink?tab=repositories).
+## Toolbox
 
-### 🌱 Currently
+| For | I use |
+|---|---|
+| AI and scripting | `Python` |
+| Web | `JavaScript` `React` `HTML` `CSS` `Tailwind CSS` |
+| Auth and backend | `Firebase` |
+| Desktop and systems | `C` `C++` `Qt` |
 
-- Improving JusticeBridge AI
-- Getting stronger at React and Firebase
-- Learning something new in every project
+## Right now
 
-### 🧰 Tools I've used
+I'm making JusticeBridge AI better and getting stronger at React and Firebase. I'd rather finish a project well than start five.
 
-`Python` `JavaScript` `React` `Firebase` `HTML` `CSS` `Tailwind CSS` `C` `C++` `Qt`
+## Beyond the editor
 
-### 🤝 Beyond code
+I'm an executive member of **IEEE WIE** (Women in Engineering) and **IEEE RAS** (Robotics and Automation Society).
 
-- Assistant Program Convener , **IEEE WIE** (Women in Engineering)
-- Program Coordinator, **IEEE RAS** (Robotics and Automation Society)
+## Say hello
 
-### 🌐 Find me
+| | |
+|---|---|
+| 🌐 Portfolio | [My digital workshop](https://thesemanticlink.github.io/My-Portfolio/) |
+| 💼 LinkedIn | [PASTE_LINKEDIN_LINK](PASTE_LINKEDIN_LINK) |
+| 🐦 X | [PASTE_TWITTER_LINK](PASTE_TWITTER_LINK) |
+| 📘 Facebook | [PASTE_FACEBOOK_LINK](PASTE_FACEBOOK_LINK) |
+| ⚔️ Codeforces | [PASTE_CODEFORCES_LINK](PASTE_CODEFORCES_LINK) |
+| 💬 Discord | PASTE_DISCORD_USERNAME |
+| ✉️ Email | sabihaferdousi357@gmail.com |
 
-- Portfolio: [My digital workshop](https://thesemanticlink.github.io/My-Portfolio/)
-- LinkedIn: [https://www.linkedin.com/in/sabiha-ferdousi-saba-201891328]
-- Facebook: [https://www.facebook.com/Sabiha.Ferdousi.4]
-- X (Twitter): [https://x.com/SabihaFerdousi4]
-- Discord: sabiha_357
-- Codeforces: [https://codeforces.com/profile/Sabiha462]
-- Email: sabihasaba2123@gmail.com
-
----
-
-*Always happy to talk about projects, ideas and collaboration. 🌿*
-
+<p align="center"><i>Open to projects, ideas and good conversations.</i></p>
