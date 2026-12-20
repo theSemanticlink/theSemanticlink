@@ -21,7 +21,6 @@ Then replace each PASTE_... below with your real link (or delete that line).
 |---|---|---|
 | [**JusticeBridge AI** (ন্যায়সেতু)](https://github.com/theSemanticlink/JusticeBridge-Ai-) | A voice-first legal co-pilot for Bangladesh. Speak a complaint or photograph a document, and it helps turn it into court-ready, AI-verified paperwork. | Python |
 | [**GateKeeper**](https://github.com/theSemanticlink/GateKeeper-react-auth) | Sign-in and protected pages, so only the right people reach private routes. | React, Firebase, React Router |
-| [**Custos Solaris**](https://github.com/theSemanticlink/Custos-Solaris) | A space weather monitoring web project, built with my team for the NASA Space Apps Challenge. | HTML, CSS, JavaScript |
 | [**PlantAura**](https://github.com/theSemanticlink/PlantAura-OnlinePlantShop) | An online plant shop where you can browse, search and shop. | HTML, CSS, JavaScript |
 
 More on my [repositories page](https://github.com/theSemanticlink?tab=repositories).
